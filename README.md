@@ -7,7 +7,7 @@ the picture what it does on a camera. With camera moves, and a viewfinder to loo
 
 ![A launch followed from well off to one side through a 200 mm lens: the camera stays where it is and turns to follow](src/CineCamera/img/cinema-camera-follow.gif)
 
-For Kerbal Space Program 1.12.x. **Needs [Keystone](https://github.com/IshiakiZ/ksp-keystone) 0.11 or later**, a separate download
+For Kerbal Space Program 1.12.x, and it **needs [Keystone](https://github.com/IshiakiZ/ksp-keystone) 0.11 or later**, a separate download
 ([on SpaceDock](https://spacedock.info/mod/4665/Keystone)): this mod does not load without it.
 
 ## Install
@@ -45,7 +45,7 @@ darker corners, colour fringing and wide lens's bend, the shake from the engines
 
 Windows 11 (Direct3D 11 and OpenGL) and Mac: tried, with TUFX and without it. On Windows on 2026-10-20 a camera with its LUT,
 false colour and focus peaking, on both (Direct3D's picture came out upside down with the look on until it was mended that
-day). Linux: never run.
+day), and it was never run on Linux.
 
 **More:** [the long description](https://github.com/IshiakiZ/ksp-cinema-camera/wiki/The-long-description) (everything in full, and what
 was tried on each system) and the rest of the [wiki](https://github.com/IshiakiZ/ksp-cinema-camera/wiki).
